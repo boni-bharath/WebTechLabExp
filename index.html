@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi Institute – Department of CSE</title>
+</head>
+<body>
+    <header>
+        <h1>Lendi institute of engineering and technology</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Welcome to <b>Lendi Institute of Engineering and Technology</b>. Our department is <i>accredited</i> and 
+                offers <mark>hands-on computing education</mark> with 10<sup>2</sup>+ research publications and clean H<sub>2</sub>O facilities.
+            </p>
+            <img src="../exp1/lendi/images.jpg" alt="College campus" width="400">
+            <p>
+                Learn web standards on the <a href="https://w3.org" target="_blank" rel="noopener noreferrer">W3C website</a>.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses &amp; Labs</h2>
+            <h3>Steps to join</h3>
+            <ol>
+                <li>Qualify in AP EAPCET</li>
+                <li>Select Lendi CSE in web counseling</li>
+                <li>Complete certificate verification at the campus</li>
+            </ol>
+
+            <h3>Campus Labs</h3>
+            <ul>
+                <li>Web Technologies Lab</li>
+                <li>Database Lab->MySQL, MongoDB</li>
+                <li>Operating Systems Lab</li>
+            </ul>
+
+            <h3>Departments</h3>
+            <dl>
+                <dt>CSE</dt>
+                <dd>Computer Science and Engineering</dd>
+                <dt>ECE</dt>
+                <dd>Electronics and Communication Engineering</dd>
+            </dl>
+        </section>
+
+        <section id="timetable">
+            <h2>Timetable</h2>
+            <table border="1">
+                <caption>CSE Weekly Schedule</caption>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>9:00 AM - 11:00 AM</th>
+                        <th>11:00 AM - 1:00 PM</th>
+                        <th>2:00 PM - 4:00 PM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Web Technologies</td>
+                        <td>Database Systems</td>
+                        <td rowspan="2">Project work</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td colspan="2">Seminar and Library</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Enquiry Form</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label>Year of Study:</label><br>
+                <input type="radio" id="y2" name="year" value="2">
+                <label for="y2">2nd Year</label>
+                <input type="radio" id="y3" name="year" value="3">
+                <label for="y3">3rd Year</label><br><br>
+
+                <label>Interests:</label><br>
+                <input type="checkbox" id="web" name="interest" value="web">
+                <label for="web">Web Development</label>
+                <input type="checkbox" id="ai" name="interest" value="ai">
+                <label for="ai">AI &amp; ML</label><br><br>
+
+                <label for="dept">Department:</label><br>
+                <select id="dept" name="dept">
+                    <option value="cse">CSE</option>
+                    <option value="ece">ECE</option>
+                </select><br><br>
+
+                <label for="msg">Message:</label><br>
+                <textarea id="msg" name="msg" rows="3" cols="35"></textarea><br><br>
+
+                <button type="submit">Send</button>
+                <button type="button">Clear</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
